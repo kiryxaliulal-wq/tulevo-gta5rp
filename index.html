@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070d1b">
+  <meta name="description" content="Кирилл Белов — история RP-проектов и игровые должности.">
+  <title>Кирилл Белов — RP Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#060b16;--panel:#0d1729;--panel2:#101f38;--line:rgba(147,180,255,.13);--text:#edf4ff;--muted:#91a2bf;--blue:#4b8dff;--cyan:#53d5ff;--green:#57e0b0}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,Arial,sans-serif;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-2;background:radial-gradient(ellipse at 75% 12%,rgba(36,105,218,.22),transparent 35%),radial-gradient(ellipse at 8% 55%,rgba(27,76,151,.15),transparent 38%),linear-gradient(145deg,#050914,#081225 55%,#050914)}
+    body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.13;background-image:linear-gradient(rgba(139,171,231,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(139,171,231,.12) 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(to bottom,black,transparent 75%)}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.04em}.brand-mark{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(135deg,#5ca5ff,#2856bd);box-shadow:0 7px 25px #2c70e64a;font-family:Unbounded;font-size:13px}
+    .nav-links{display:flex;gap:30px;color:var(--muted);font-size:13px;font-weight:700}.nav-links a{transition:.25s}.nav-links a:hover{color:white}
+    .hero{min-height:630px;display:grid;grid-template-columns:1.04fr .96fr;align-items:center;position:relative;padding:62px 0 54px}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;padding:9px 14px;border:1px solid rgba(86,151,255,.25);border-radius:100px;background:#10234770;color:#a9caff;font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:800}
+    .dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 14px var(--green);animation:pulse 1.8s infinite}
+    h1{font-family:Unbounded,Manrope,sans-serif;font-size:clamp(42px,6.2vw,78px);line-height:1.08;letter-spacing:-.065em;margin:26px 0 18px;font-weight:700}
+    h1 span{display:block;background:linear-gradient(100deg,#fff 5%,#8bbcff 58%,#5de0ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{max-width:510px;color:#a6b5ce;font-size:16px;line-height:1.85;margin:0 0 30px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 19px;border-radius:13px;font-size:13px;font-weight:800;transition:transform .25s,box-shadow .25s}.btn:hover{transform:translateY(-3px)}.btn-primary{background:linear-gradient(110deg,#3d82f6,#2561d5);box-shadow:0 12px 30px #2868df40}.btn-ghost{border:1px solid var(--line);background:#ffffff08;color:#c5d5ef}
+    .hero-art{position:relative;min-height:500px;display:grid;place-items:center}.art-glow{position:absolute;width:420px;height:420px;border-radius:50%;background:#286de9;filter:blur(115px);opacity:.2}.hero-art img{position:relative;width:min(100%,520px);max-height:590px;object-fit:contain;filter:drop-shadow(0 28px 45px #000b);animation:float 6s ease-in-out infinite}
+    .art-label{position:absolute;bottom:30px;left:2%;padding:14px 17px;border:1px solid #ffffff20;background:#09172bd9;backdrop-filter:blur(14px);border-radius:14px;box-shadow:0 15px 40px #0006}.art-label small{display:block;color:var(--muted);font-size:10px;letter-spacing:.14em;text-transform:uppercase}.art-label strong{display:block;margin-top:5px;font-family:Unbounded;font-size:13px}
+    .section{padding:60px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:26px}.kicker{color:#6ca9ff;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:800}.section h2{font-family:Unbounded;font-size:clamp(25px,3vw,36px);letter-spacing:-.05em;margin:10px 0 0}.section-desc{max-width:400px;color:var(--muted);font-size:13px;line-height:1.7}
+    .current-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.project{position:relative;overflow:hidden;min-height:220px;padding:27px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(135deg,#122441,#0b1528 78%);transition:.35s}.project:hover{transform:translateY(-5px);border-color:#579aff70;box-shadow:0 20px 55px #0005}.project:after{content:"";position:absolute;width:230px;height:230px;right:-65px;top:-85px;border-radius:50%;background:#337ffb;filter:blur(90px);opacity:.18}
+    .project-top{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:1}.status{display:inline-flex;align-items:center;gap:8px;color:#8ce7c8;background:#163b3970;border:1px solid #57e0b033;padding:7px 10px;border-radius:50px;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.project-logo{height:49px;max-width:150px;object-fit:contain}.go-logo{font-family:Unbounded;font-size:19px;font-weight:700;letter-spacing:-.07em;color:#f5f8ff}.go-logo span{color:#58a2ff}.project h3{font-family:Unbounded;font-size:24px;margin:27px 0 8px;position:relative;z-index:1}.project p{color:var(--muted);font-size:13px;margin:0;position:relative;z-index:1}.empty-role{display:inline-block;margin-top:18px;color:#b9c9e2;font-size:11px;border:1px solid var(--line);padding:8px 11px;border-radius:9px;background:#ffffff06}
+    .history{display:grid;gap:14px}.history-card{border:1px solid var(--line);border-radius:20px;background:linear-gradient(135deg,#0d192d,#0a1323);overflow:hidden}.history-head{width:100%;border:0;background:transparent;color:inherit;text-align:left;display:flex;align-items:center;justify-content:space-between;padding:21px 24px;cursor:pointer;font:inherit}.history-title{display:flex;align-items:center;gap:15px}.history-icon{width:43px;height:43px;border-radius:13px;display:grid;place-items:center;background:#1a3155;color:#8ebcff;font-family:Unbounded;font-size:13px;font-weight:700}.history-title strong{display:block;font-family:Unbounded;font-size:16px}.history-title small{display:block;margin-top:5px;color:var(--muted);font-size:11px}.chevron{color:#83a8e8;font-size:20px;transition:transform .3s}.history-card.open .chevron{transform:rotate(180deg)}.roles{display:none;padding:0 24px 23px}.history-card.open .roles{display:block;animation:reveal .35s ease}.role-list{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.role{padding:13px 15px;border:1px solid #ffffff0d;border-radius:12px;background:#ffffff05}.role b{display:block;font-size:12px;color:#e3edff}.role span{display:block;color:#90a4c5;font-size:11px;margin-top:5px}
+    .return-note{margin-top:20px;padding:19px 22px;border:1px solid #4d86dc35;border-radius:16px;background:linear-gradient(100deg,#10264a80,#0d192b80);color:#aabbd6;font-size:12px;line-height:1.7}.return-note b{color:#e6f0ff}
+    footer{border-top:1px solid var(--line);padding:28px 0 36px;color:#71829f;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:18px;align-items:center}.credit{color:#a8c4ee;font-weight:800;letter-spacing:.04em}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}@keyframes pulse{50%{opacity:.45;box-shadow:0 0 4px var(--green)}}@keyframes reveal{from{opacity:0;transform:translateY(-7px)}to{opacity:1;transform:none}}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:55px;min-height:auto}.hero-copy{position:relative;z-index:2}.hero-art{min-height:390px;margin-top:-5px}.hero-art img{max-height:440px;width:min(100%,430px)}.art-label{bottom:8px;left:0}.section-head{display:block}.section-desc{margin-top:13px}.nav-links{gap:15px}.nav-links a{font-size:11px}}
+    @media(max-width:560px){.wrap{width:min(100% - 30px,1160px)}.nav{height:68px}.nav-links{gap:12px}.nav-links a{font-size:10px}.brand{font-size:12px}.brand-mark{width:32px;height:32px}.hero{padding-top:45px}.lead{font-size:14px}.hero-art{min-height:330px}.current-grid{grid-template-columns:1fr}.project{min-height:205px}.role-list{grid-template-columns:1fr}.history-head{padding:17px}.roles{padding:0 17px 18px}.history-title strong{font-size:14px}.footer-inner{align-items:flex-start;flex-direction:column}.section{padding:45px 0}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#"><span class="brand-mark">KB</span><span>PERSONAL RP PROFILE</span></a>
+    <nav class="nav-links"><a href="#now">Сейчас</a><a href="#history">История</a></nav>
+  </header>
+
+  <main>
+    <section class="wrap hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="dot"></span> PLAYER PROFILE / 2026</div>
+        <h1>Кирилл <span>Белов</span></h1>
+        <p class="lead">Мой путь в мире RolePlay-проектов: где играю сейчас, какие фракции проходил и какие должности занимал.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#now">Текущие проекты <span>↘</span></a>
+          <a class="btn btn-ghost" href="#history">Моя история <span>→</span></a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="art-glow"></div>
+        <img src="assets/hero.webp" alt="Персонаж в стиле GTA с ключами">
+        <div class="art-label"><small>ROLEPLAY JOURNEY</small><strong>МОЯ ИГРОВАЯ ИСТОРИЯ</strong></div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="now">
+      <div class="section-head reveal">
+        <div><div class="kicker">01 / CURRENT STATUS</div><h2>Играю сейчас</h2></div>
+        <p class="section-desc">Проекты, на которых я начинаю свой новый этап. Информация о должностях будет обновляться по мере игры.</p>
+      </div>
+      <div class="current-grid">
+        <article class="project reveal">
+          <div class="project-top"><span class="status"><span class="dot"></span> Сейчас играю</span><div class="go-logo">GO<span>AMAZING</span> 2.0</div></div>
+          <h3>GOAMAZING 2.0</h3><p>Новый проект в моей RP-истории.</p>
+          <span class="empty-role">Должность: пока не занимал</span>
+        </article>
+        <article class="project reveal">
+          <div class="project-top"><span class="status"><span class="dot"></span> Сейчас играю</span><img class="project-logo" src="assets/region-logo.png" alt="Логотип Region RP"></div>
+          <h3>Region RP</h3><p>Начинаю свой путь на проекте.</p>
+          <span class="empty-role">Должность: пока не занимал</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="history">
+      <div class="section-head reveal">
+        <div><div class="kicker">02 / PREVIOUS PROJECTS</div><h2>Моя история</h2></div>
+        <p class="section-desc">Проекты, на которых я играл раньше и куда планирую однажды вернуться.</p>
+      </div>
+      <div class="history reveal">
+        <article class="history-card open">
+          <button class="history-head" aria-expanded="true">
+            <span class="history-title"><span class="history-icon">RM</span><span><strong>RMRP</strong><small>Ранее играл · планирую вернуться</small></span></span><span class="chevron">⌄</span>
+          </button>
+          <div class="roles">
+            <div class="role-list">
+              <div class="role"><b>Референт Аппарата Губернатора</b><span>3 раза</span></div>
+              <div class="role"><b>ГИБДД</b><span>Сержант</span></div>
+              <div class="role"><b>ЦГБ 3</b><span>Санитар</span></div>
+              <div class="role"><b>ЦОДД</b><span>Младший инспектор</span></div>
+              <div class="role"><b>ЦГБ 7</b><span>Фармацевт</span></div>
+              <div class="role"><b>ФСИН</b><span>Рядовой</span></div>
+              <div class="role"><b>Государственная Дума</b><span>Депутат 5–6 созыва</span></div>
+              <div class="role"><b>УВД</b><span>Сержант</span></div>
+              <div class="role"><b>СТО «Белозерские»</b><span>Рекрут 5 ранга · Блатной</span></div>
+            </div>
+          </div>
+        </article>
+        <article class="history-card">
+          <button class="history-head" aria-expanded="false">
+            <span class="history-title"><span class="history-icon">RR</span><span><strong>Radmir RP</strong><small>Ранее играл · планирую вернуться</small></span></span><span class="chevron">⌄</span>
+          </button>
+          <div class="roles">
+            <div class="role-list">
+              <div class="role"><b>МВД</b><span>Лейтенант</span></div>
+              <div class="role"><b>Правительство</b><span>Лицензер</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="return-note reveal"><b>В планах:</b> однажды вернуться на RMRP и Radmir RP. А пока — новые знакомства, новые фракции и новые истории на Region RP и GOAMAZING 2.0.</div>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-inner"><span>© 2026 · Кирилл Белов · Personal RP Profile</span><span class="credit">DESIGNED BY VINOKUROV KIRUSHA</span></div></footer>
+  <script>
+    document.querySelectorAll('.history-head').forEach(button=>{
+      button.addEventListener('click',()=>{
+        const card=button.closest('.history-card');
+        card.classList.toggle('open');
+        button.setAttribute('aria-expanded',card.classList.contains('open'));
+      });
+    });
+    const observer=new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}});
+    },{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+  </script>
+</body>
+</html>
